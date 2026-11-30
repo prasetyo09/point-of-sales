@@ -1,6 +1,6 @@
 # Point of Sales System
 
-Aplikasi Point of Sales berbasis web.
+Web-based Point of Sales application.
 
 ## Features
 
@@ -65,3 +65,6 @@ Aplikasi Point of Sales berbasis web.
 ### Leader
 - Email = michael.leader@pos-demo.com
 - Passwword = michael.leader123
+
+**Note:** This account is provided
+for demonstration purposes only.
