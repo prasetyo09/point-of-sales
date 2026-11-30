@@ -15,11 +15,42 @@ Aplikasi Point of Sales berbasis web.
 - MySQL
 - Bootstrap
 
+## Screenshot Application
+
+### Log in
+<p align="center">
+    <img src="public/assets/screen-login.png" width="550">
+</p>
+
+### Dashboard
+<p align="center">
+    <img src="public/assets/screen-dashboard.png" width="550">
+</p>
+
+### Products
+<p align="center">
+    <img src="public/assets/screen-products.png" width="550">
+</p>
+
+### Transactions
+<p align="center">
+    <img src="public/assets/screen-order.png" width="550">
+</p>
+
+### Reports
+<p align="center">
+    <img src="public/assets/screen-reports.png" width="550">
+</p>
+
 ## Databases
 
 <p align="center">
     <img src="public/assets/erd_point_of_sales.jpg" width="550">
 </p>
+
+## Website Demo
+<p><a href="https://point-of-sales-prasetyo.vercel.app/">Click Here</a></p>
+
 
 ## Demo Accounts
 
